@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="original_fee_strikethrough"><s>$ 2.0</s></string>
+</resources>
